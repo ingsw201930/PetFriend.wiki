@@ -14,6 +14,7 @@ Estudiante de Ingeniería de sistemas, octavo semestre. Tengo 21 años, pertenez
 
 
 **Camilo Muñoz**
-![image](https://d500.epimg.net/cincodias/imagenes/2016/07/04/lifestyle/1467646262_522853_1467646344_noticia_normal.jpg)
+![image](https://www.centraltest.es/sites/all/files/ct-images/logos-products/profil-competences-2.png)
+
 Edad: 20 años
 Estudiante de Ingeniería de Sistemas con énfasis en Inteligencia Artificial de la Pontificia Universidad Javeriana. Tengo experiencia en Java, C++, C, Prolog, SQL. En el momento me encuentro aprendiendo TypeScript
