@@ -10,4 +10,7 @@ Estudiante de octavo semestre de Ingeniería de Sistemas, con énfasis en Sistem
 
 **Leyder Vera**
 
+Estudiante de Ingeniería de sistemas, octavo semestre. Tengo 21 años, pertenezco a ACM, he participado en una maratón de programación nacional dirigida por ICPC. Tengo habilidades en c++ y Java, estoy aprendiendo TypeScript.
+
+
 **Camilo Muñoz**
