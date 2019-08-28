@@ -6,7 +6,7 @@ Estudiante de octavo semestre de Ingeniería de Sistemas, con énfasis en Sistem
 
 ## Dorian René Moreno
 
-Estudiante de octavo semestre de Ingeniería de Sistemas con énfasis en computación gráfica. 
+Estudiante de octavo semestre de Ingeniería de Sistemas con énfasis en computación gráfica y miembro activo de ACM.
 
 ## Brayan Garcia
 
