@@ -6,13 +6,12 @@ Estudiante de octavo semestre de Ingeniería de Sistemas, con énfasis en Sistem
 
 ## Dorian René Moreno
 
-Estudiante de octavo semestre de Ingeniería de Sistemas con énfasis en computación gráfica y miembro activo de ACM.
+Estudiante de octavo semestre de Ingeniería de Sistemas con énfasis en computación gráfica, miembro activo de ACM e integrante del grupo de programación competitiva. Competente en C++, Java y Python.
 
 ## Brayan Garcia
 
 ## Leyder Vera
 
 Estudiante de Ingeniería de sistemas, octavo semestre. Tengo 21 años, pertenezco a ACM, he participado en una maratón de programación nacional dirigida por ICPC. Tengo habilidades en c++ y Java, estoy aprendiendo TypeScript.
-
 
 ## Camilo Muñoz
